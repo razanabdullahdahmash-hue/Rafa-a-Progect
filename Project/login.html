@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Personal Portfolio - Login</title>
+  <!-- ربط Bootstrap -->
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+  <style>
+    body {
+      /* خلفية صورة + تدرج لوني */
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                  url("picture/Bluemoon/2.jpg") no-repeat center center/cover;
+      height: 100vh;
+    }
+    .card {
+      background-color: rgba(255, 255, 255, 0.9); /* شفافية بسيطة */
+      border-radius: 15px;
+    }
+  </style>
+</head>
+<body class="d-flex justify-content-center align-items-center">
+
+  <div class="card shadow p-4" style="width: 350px;">
+    <h1 class="text-center mb-4">Login</h1>
+
+    <form action="#" method="post">
+      <!-- Username -->
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="User name" name="u-name">
+      </div>
+
+      <!-- Password -->
+      <div class="mb-3">
+        <input required type="password" class="form-control" placeholder="Password" name="u-pass">
+      </div>
+
+      <!-- Login button -->
+      <button type="submit" class="btn btn-primary w-100">Login</button>
+
+      <!-- Register link -->
+      <p class="text-center mt-3">
+        Don't have account? <a href="#">Register</a>
+      </p>
+    </form>
+  </div>
+
+  <!-- ربط Bootstrap JS -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

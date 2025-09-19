@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-image: url('../Picture/Bluemoon/2.jpg');
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.container{
+    width: 80%;
+    height: 80%;
+    background-color:  rgb(5, 5, 78);
+    border-radius: 20px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+}
+nav .logo{
+    color: white;
+    flex-shrink: 0;
+    font-size: 30px;
+}
+nav ul li{
+    display: inline-block;
+    margin: 0 6px;
+    padding:10px ;
+    flex-shrink: 0;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+nav ul li a:hover{
+    color: rgb(83, 171, 235);
+    cursor: pointer;
+}
+.container .content{
+    width: 90%;
+    height: 60%;
+    margin: auto;
+    padding: 20px;
+    padding-top: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly ;
+    
+}
+.form h2{
+    margin: 10px 0;
+}
+.form{
+    width: 300px;
+    height: 120%;
+    margin: 5px;
+    padding: 20px;
+    text-align: center;
+    color:white;
+    border: 2px solid rgba(83, 171, 235,0.15);
+    border-radius: 20px;
+    background-color:rgba(54, 108, 169, 0.15) ;
+    
+}
+input{
+    width: 90%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    
+}
+input::placeholder{
+    color: black;
+    opacity:0.5;
+}
+a{
+    color: white;
+}
+a:hover{
+    color: rgb(83, 171, 235);
+}
+button{
+    width: 50%;
+    padding: 8px;
+   background-color: rgb(83, 171, 235);
+    
+    font-size: 18px;
+    font-weight: 400;
+    border: none;
+    
+}
+button:hover{
+    color: white;
+    background-color:rgb(83, 171, 235);
+}
+p{
+    font-size: 14px;
+    margin-top: 25px;
+}
+.icon{
+    width: 50%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: medium;
+    line-height: 40px;
+    
+}
+.icon i{
+    color:rgb(83, 171, 235);
+}
+.icon i:hover{
+    color: white;
+}
+@media (max-width:990px){
+    nav{
+        display: flex;
+        
+        align-items: center;
+        flex-direction: column;
+        width: 80%;
+        margin:auto;
+        padding: 20px 0;
+        
+    }
+    nav .logo{
+        color: white;
+        flex-shrink: 0;
+        font-size:18px;
+    }
+    nav ul
+    {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 10%;
+        margin:auto;
+        padding: 10px 0;
+    }
+    .form{
+        width: 250px;
+        height: 100%;
+        color:white;
+        border: 2px solid rgba(83, 171, 235,0.15);
+        border-radius: 20px;
+        background-color:rgba(54, 108, 169, 0.15) ;
+        
+    }
+    .icon{
+        width: 30%;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: small;
+        line-height: 40px;
+
+    }
+}
+@media (max-width:622px){
+    .icon{
+        display: none;
+    }
+
+}
